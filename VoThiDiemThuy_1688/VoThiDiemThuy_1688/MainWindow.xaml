@@ -1,0 +1,88 @@
+﻿<Window x:Class="VoThiDiemThuy_1688.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Quản lý Sách" Height="600" Width="900" WindowStartupLocation="CenterScreen">
+
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <!-- Form nhập liệu -->
+            <RowDefinition Height="Auto"/>
+            <!-- Nút chức năng -->
+            <RowDefinition Height="*"/>
+            <!-- DataGrid -->
+        </Grid.RowDefinitions>
+
+        <!-- Form nhập liệu -->
+        <Grid Grid.Row="0" Margin="0,0,0,10">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="150"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="150"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="40"/>
+                <RowDefinition Height="40"/>
+                <RowDefinition Height="40"/>
+                <RowDefinition Height="40"/>
+            </Grid.RowDefinitions>
+
+            <!-- Mã Sách -->
+            <Label Grid.Row="0" Grid.Column="0" Content="Mã Sách:" VerticalAlignment="Center" FontSize="16"/>
+            <TextBox Grid.Row="0" Grid.Column="1" x:Name="txtMaSach" FontSize="16" Margin="5"/>
+
+            <!-- Tên Sách -->
+            <Label Grid.Row="0" Grid.Column="2" Content="Tên Sách:" VerticalAlignment="Center" FontSize="16"/>
+            <TextBox Grid.Row="0" Grid.Column="3" x:Name="txtTenSach" FontSize="16" Margin="5"/>
+
+            <!-- Tác Giả -->
+            <Label Grid.Row="1" Grid.Column="0" Content="Tác Giả:" VerticalAlignment="Center" FontSize="16"/>
+            <TextBox Grid.Row="1" Grid.Column="1" x:Name="txtTacGia" FontSize="16" Margin="5"/>
+
+            <!-- Năm XB -->
+            <Label Grid.Row="1" Grid.Column="2" Content="Năm XB:" VerticalAlignment="Center" FontSize="16"/>
+            <TextBox Grid.Row="1" Grid.Column="3" x:Name="txtNamXB" FontSize="16" Margin="5"/>
+
+            <!-- Ngày Nhập -->
+            <Label Grid.Row="2" Grid.Column="0" Content="Ngày Nhập:" VerticalAlignment="Center" FontSize="16"/>
+            <DatePicker Grid.Row="2" Grid.Column="1" x:Name="dpNgayNhap" FontSize="16" Margin="5"/>
+
+            <!-- Giá -->
+            <Label Grid.Row="2" Grid.Column="2" Content="Giá:" VerticalAlignment="Center" FontSize="16"/>
+            <TextBox Grid.Row="2" Grid.Column="3" x:Name="txtGia" FontSize="16" Margin="5"/>
+
+            <!-- Thể Loại -->
+            <Label Grid.Row="3" Grid.Column="0" Content="Thể Loại:" VerticalAlignment="Center" FontSize="16"/>
+            <ComboBox  Grid.Row="3" Grid.Column="1" x:Name="cbTheLoai" FontSize="16" Margin="5"/>
+
+            <Label Content="Tìm Kiếm:" VerticalAlignment="Center" FontSize="16" Grid.Column="2" Grid.ColumnSpan="2" Margin="5,10,285,0" Grid.Row="3"/>
+            <TextBox x:Name="txtTimKiem" FontSize="16" Margin="5,4,5,0" TextChanged="txtTimKiem_TextChanged" Grid.Column="3" Grid.Row="3"/>
+        </Grid>
+
+        <!-- Nút chức năng -->
+        <StackPanel Grid.Row="1" Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,10,0,10">
+            <Button Content="Thêm" Width="100" Height="40" FontSize="16" Margin="5" Click="Them_Click"/>
+            <Button Content="Sửa" Width="100" Height="40" FontSize="16" Margin="5" Click="Sua_Click"/>
+            <Button Content="Xóa" Width="100" Height="40" FontSize="16" Margin="5" Click="Xoa_Click"/>
+            <Button Content="Làm mới" Width="100" Height="40" FontSize="16" Margin="5" Click="LamMoi_Click"/>
+            <Button Content="Thoát" Width="100" Height="40" FontSize="16" Margin="5" Click="Thoat_Click"/>
+            <Button  Content="Tìm kiếm" Width="100" Height="40" FontSize="16" Click="btnTimKiem_Click"/>
+        </StackPanel>
+
+
+        <!-- DataGrid hiển thị danh sách sách -->
+        <DataGrid x:Name="dgSach" AutoGenerateColumns="False" Grid.Row="2"
+                  SelectionChanged="dgSach_SelectionChanged" Margin="0,10,0,0">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Mã Sách" Binding="{Binding MaSach}" Width="80"/>
+                <DataGridTextColumn Header="Tên Sách" Binding="{Binding TenSach}" Width="180"/>
+                <DataGridTextColumn Header="Tác Giả" Binding="{Binding TacGia}" Width="150"/>
+                <DataGridTextColumn Header="Năm XB" Binding="{Binding NamXB}" Width="100"/>
+                <DataGridTextColumn Header="Ngày Nhập" Binding="{Binding NgayNhap}" Width="120"/>
+                <DataGridTextColumn Header="Giá" Binding="{Binding Gia}" Width="100"/>
+                <DataGridTextColumn  Header="Thể Loại" Binding="{Binding TenTheLoai}" Width="120"/>
+            </DataGrid.Columns>
+        </DataGrid>
+    </Grid>
+</Window>

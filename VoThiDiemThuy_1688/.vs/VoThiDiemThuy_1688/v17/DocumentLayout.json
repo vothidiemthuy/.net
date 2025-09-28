@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\VoThiDiemThuy_1688\\VoThiDiemThuy_1688\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9071A493-6CE9-42C7-A7E7-5E24B1C7F34F}|VoThiDiemThuy_1688\\VoThiDiemThuy_1688.csproj|d:\\vothidiemthuy_1688\\vothidiemthuy_1688\\vothidiemthuy_1688\\vothidiemthuy_1688.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{9071A493-6CE9-42C7-A7E7-5E24B1C7F34F}|VoThiDiemThuy_1688\\VoThiDiemThuy_1688.csproj|solutionrelative:vothidiemthuy_1688\\vothidiemthuy_1688.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9071A493-6CE9-42C7-A7E7-5E24B1C7F34F}|VoThiDiemThuy_1688\\VoThiDiemThuy_1688.csproj|d:\\vothidiemthuy_1688\\vothidiemthuy_1688\\vothidiemthuy_1688\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9071A493-6CE9-42C7-A7E7-5E24B1C7F34F}|VoThiDiemThuy_1688\\VoThiDiemThuy_1688.csproj|solutionrelative:vothidiemthuy_1688\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9071A493-6CE9-42C7-A7E7-5E24B1C7F34F}|VoThiDiemThuy_1688\\VoThiDiemThuy_1688.csproj|d:\\vothidiemthuy_1688\\vothidiemthuy_1688\\vothidiemthuy_1688\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9071A493-6CE9-42C7-A7E7-5E24B1C7F34F}|VoThiDiemThuy_1688\\VoThiDiemThuy_1688.csproj|solutionrelative:vothidiemthuy_1688\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 41,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "VoThiDiemThuy_1688",
+              "DocumentMoniker": "D:\\VoThiDiemThuy_1688\\VoThiDiemThuy_1688\\VoThiDiemThuy_1688\\VoThiDiemThuy_1688.csproj",
+              "RelativeDocumentMoniker": "VoThiDiemThuy_1688\\VoThiDiemThuy_1688.csproj",
+              "ToolTip": "D:\\VoThiDiemThuy_1688\\VoThiDiemThuy_1688\\VoThiDiemThuy_1688\\VoThiDiemThuy_1688.csproj",
+              "RelativeToolTip": "VoThiDiemThuy_1688\\VoThiDiemThuy_1688.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-28T12:53:28.858Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\VoThiDiemThuy_1688\\VoThiDiemThuy_1688\\VoThiDiemThuy_1688\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "VoThiDiemThuy_1688\\MainWindow.xaml",
+              "ToolTip": "D:\\VoThiDiemThuy_1688\\VoThiDiemThuy_1688\\VoThiDiemThuy_1688\\MainWindow.xaml",
+              "RelativeToolTip": "VoThiDiemThuy_1688\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-26T05:38:56.06Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\VoThiDiemThuy_1688\\VoThiDiemThuy_1688\\VoThiDiemThuy_1688\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "VoThiDiemThuy_1688\\MainWindow.xaml.cs",
+              "ToolTip": "D:\\VoThiDiemThuy_1688\\VoThiDiemThuy_1688\\VoThiDiemThuy_1688\\MainWindow.xaml.cs*",
+              "RelativeToolTip": "VoThiDiemThuy_1688\\MainWindow.xaml.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T05:38:51.543Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
